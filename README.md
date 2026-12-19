@@ -4,12 +4,12 @@
 
 ---
 
-## 📌 Overview
+## Overview
 Sustainability initiatives often struggle when ambitious goals are separated from practical constraints. This repository summarizes the problem-framing approach, feasibility evaluation, and presentation workflow developed for the *Sürdürülebilir Geleceğe Yolculuk Proje Yarışması* (Journey to a Sustainable Future Project Competition).
 
 ---
 
-## 🎯 Context & Milestone
+## Context & Milestone
 - **Event:** Sürdürülebilir Geleceğe Yolculuk Proje Yarışması
 - **Venue:** Pamukkale University, Denizli, Turkey
 - **Milestone:** Award ceremony participation (**May 22, 2024**)
@@ -17,7 +17,7 @@ Sustainability initiatives often struggle when ambitious goals are separated fro
 
 ---
 
-## ⚙️ Project Framing Methodology
+## Project Framing Methodology
 
 | Phase | Core Question | Deliverable |
 | :--- | :--- | :--- |
@@ -28,11 +28,11 @@ Sustainability initiatives often struggle when ambitious goals are separated fro
 
 ---
 
-## 💡 Key Takeaways
+## Key Takeaways
 - Framing a project around **measurable constraints** makes feasibility discussions far stronger than broad, abstract sustainability claims.
 - Translating technical assumptions into concise, judge-ready takeaways is critical during live award evaluations.
 
 ---
 
-## 🔒 Repository Scope
+## Repository Scope
 This public repository holds high-level, non-confidential documentation notes for portfolio completeness. Full presentation decks and raw submission files are kept private.
